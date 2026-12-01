@@ -108,8 +108,8 @@ header div a {
   display: flex;
 
   padding: 10px;
-  width: 100px;
-  height: 30px;
+  width: 120px;
+  height: 50px;
 
   justify-content: center;
   align-items: center;
@@ -167,6 +167,7 @@ header div a {
 }
 
 .wybrane {
+  box-sizing: content-box;
   background-color: orange !important;
   border: solid orange 2px;
 }
@@ -187,8 +188,8 @@ header div a {
   justify-content: center;
   align-items: center;
 
-  width: 9cqh;
-  height: 9cqh;
+  width: 10.5cqh;
+  height: 10.5cqh;
 
   font-size: 2cqh;
 }
@@ -268,7 +269,7 @@ header div a {
 
   background-color: #f4f4f4;
 
-  width: 16cqh;
+  width: 17.3cqh;
   padding: 0.65cqh;
   border-radius: 10px;
 
@@ -326,8 +327,8 @@ header div a {
   border: none;
   background-color: #e5f1e8;
   color: #235d3a;
-  width: 26.6cqh;
-  height: 6.65cqh;
+  width: 27.9cqh;
+  height: 7.95cqh;
   padding: 0.65cqh;
   border-radius: 10px;
 
@@ -336,7 +337,7 @@ header div a {
 
 .koszykDuze img {
   width: 2.6cqh;
-  padding: 1.3cqh;
+  margin: 1.3cqh;
 }
 
 .koszykDuze span {
@@ -351,6 +352,7 @@ header div a {
 
 .strefaKoszykowaDuze {
   display: flex;
+  align-items: center;
   margin-top: 4cqh;
 
   margin-left: auto;
