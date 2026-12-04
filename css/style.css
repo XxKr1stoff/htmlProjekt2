@@ -75,15 +75,11 @@ body {
 header {
   display: flex;
   align-items: center;
-
+  width: 1304px;
   height: 50px;
-
-  flex: 1;
-
   color: black;
   margin: 35px;
   margin-left: 65px;
-
   gap: 45px;
 }
 
@@ -133,10 +129,8 @@ header div a {
 #mainContent {
   display: flex;
   flex-direction: column;
-
-  width: 100%;
-  height: 100%;
-
+  min-width: calc(100vw - 90px);
+  width: max-content;
   margin-bottom: 50px;
 }
 
@@ -207,7 +201,9 @@ header div a {
 #classicBurger {
   display: flex;
   flex-direction: column;
-  height: 700px;
+
+  flex-shrink: 0;
+  height: 800px;
   aspect-ratio: 0.75 / 1;
   margin-left: 65px;
   border: solid #eee 2px;
@@ -366,4 +362,222 @@ header div a {
   font-family: sans-serif, Arial, Helvetica;
   font-weight: bold;
   margin-right: 2.6cqh;
+}
+
+.malyBurger {
+  display: flex;
+  flex-direction: column;
+  background-color: #f7f7f7;
+
+  flex-shrink: 0;
+  height: 390px;
+  min-height: 390px;
+  width: 332px;
+  min-width: 332px;
+  border: solid #eee 2px;
+  border-radius: 50px;
+
+  padding: 22px;
+
+  box-sizing: border-box;
+  container-type: size;
+
+  transition:
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.malyBurger > img {
+  height: 40cqh;
+  margin: 5px;
+  margin-left: auto;
+  margin-right: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.malyBurger > h1 {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.koszykMale img {
+  width: 5cqh;
+  height: 5cqh;
+}
+
+.koszykMale {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  font-size: 2.4cqh;
+  font-weight: bold;
+  font-family: sans-serif, Arial, Helvetica;
+  border: none;
+  background-color: #e5f1e8;
+  color: #235d3a;
+  padding: 0.65cqh;
+  border-radius: 10px;
+
+  cursor: pointer;
+  width: 11cqh;
+  height: 11cqh;
+  margin: 0;
+}
+
+.kropkiMale {
+  display: flex;
+
+  gap: 4px;
+  align-items: center;
+}
+
+.kropkiMale span {
+  background-color: #ccc;
+  width: 8px;
+  height: 8px;
+  border-radius: 100%;
+}
+
+.kcalMale {
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+
+  justify-self: flex-end;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  padding: 0.55cqh;
+  border: #eee solid 2px;
+  border-radius: 100%;
+
+  align-self: flex-end;
+  justify-content: center;
+  align-items: center;
+
+  width: 15.5cqh;
+  height: 15.5cqh;
+
+  font-size: 2cqh;
+}
+
+.kcalMale h3 {
+  font-size: 12px;
+  font-weight: bold;
+  margin: 0px;
+  padding: 0px;
+}
+
+.kcalMale span {
+  font-size: 10px;
+  color: #888;
+}
+
+main {
+  display: flex;
+}
+
+#PrawaSekcja {
+  display: flex;
+  flex-direction: row !important;
+  flex-wrap: wrap;
+  width: 704px;
+  flex-shrink: 0;
+  height: auto;
+  gap: 20px;
+  margin-left: 20px;
+}
+
+.opisMale {
+  color: #555;
+  font-size: 4.2cqh;
+  text-align: center;
+  margin: 10px;
+}
+
+.dolMale {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: auto;
+  padding: 0 2cqh 1.5cqh 2cqh;
+  box-sizing: border-box;
+}
+
+.iloscMale {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5cqh;
+  font-family: sans-serif, Arial, Helvetica;
+  background-color: #ededed;
+  width: 24cqh;
+  height: 11cqh;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.iloscMale button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 5.5cqh;
+  height: 5.5cqh;
+  line-height: 1;
+  font-size: 4.5cqh;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.iloscMale span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 4cqh;
+  font-size: 4.2cqh;
+  font-weight: bold;
+  color: #222;
+}
+
+.strefaKoszykowaMale {
+  display: flex;
+  flex-direction: row;
+}
+
+.cenaMale {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  font-size: 5.6cqh;
+  font-family: sans-serif, Arial, Helvetica;
+  font-weight: bold;
+  margin-right: 2.6cqh;
+}
+
+.malyBurger:hover,
+#classicBurger:hover {
+  scale: 1.01;
+}
+
+.malyBurger:hover,
+#classicBurger:hover {
+  transition: scale 0.5s ease;
+}
+
+#classicBurger > img,
+.malyBurger > img {
+  transition: transform 0.5s ease;
+}
+
+#classicBurger:hover > img,
+.malyBurger:hover > img {
+  transform: rotate(2deg);
 }
