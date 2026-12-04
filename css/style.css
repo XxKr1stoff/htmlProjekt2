@@ -92,7 +92,31 @@ header a {
   color: black;
 }
 
-header div {
+#aktualnaZakladka {
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+  white-space: nowrap;
+
+  color: green;
+}
+
+#wybranaZakladka {
+  display: flex;
+  flex-direction: column;
+
+  margin-bottom: 7px;
+}
+
+#wybranaZakladka span {
+  background-color: green;
+  width: 7px;
+  height: 7px;
+  border-radius: 100%;
+  align-self: center;
+}
+
+#sekcjaLoginowa {
   display: flex;
   gap: 15px;
   justify-self: flex-end;
@@ -100,7 +124,7 @@ header div {
   margin-left: auto;
 }
 
-header div a {
+#sekcjaLoginowa a {
   display: flex;
 
   padding: 10px;
