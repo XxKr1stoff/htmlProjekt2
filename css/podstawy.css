@@ -1,0 +1,74 @@
+:root {
+  --czcionkaTekst: "Gelasio", Georgia, serif;
+  --czcionkaElementy: "Inter", Arial, sans-serif;
+
+  --kolorTekstu: rgb(26, 26, 26);
+  --kolorOpisu: rgb(94, 94, 94);
+  --kolorMalegoOpisu: rgb(107, 107, 107);
+
+  --kolorAktywnejZakladki: rgb(21, 128, 61);
+
+  --tloLogowania: rgb(194, 65, 12);
+  --tloRejestracji: rgb(253, 236, 231);
+  --tekstRejestracji: rgb(180, 56, 26);
+
+  --tloKoszyka: rgb(227, 241, 231);
+  --tekstKoszyka: rgb(22, 101, 52);
+
+  --aktywnaKropka: rgb(232, 96, 60);
+  --nieaktywnaKropka: rgb(212, 212, 212);
+
+  --tloMalejKarty: rgb(246, 246, 246);
+  --obramowanieKarty: rgb(232, 232, 232);
+
+  --tloDuzegoLicznika: rgb(242, 242, 242);
+  --tloMalegoLicznika: rgb(233, 233, 233);
+
+  --bialy: rgb(255, 255, 255);
+
+  --szerokoscPaska: 96px;
+  --odstepKart: 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  margin: 0;
+  background-color: var(--bialy);
+  color: var(--kolorTekstu);
+  font-family: var(--czcionkaTekst);
+}
+
+button {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  line-height: 1.2;
+}

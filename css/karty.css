@@ -1,0 +1,179 @@
+.produkty {
+  display: flex;
+  align-items: stretch;
+  gap: var(--odstepKart);
+}
+
+.karta {
+  position: relative;
+  min-width: 0;
+}
+
+.duzaKarta {
+  display: flex;
+  flex-direction: column;
+  width: 45%;
+  padding: 28px;
+  border: 1px solid var(--obramowanieKarty);
+  border-radius: 32px;
+}
+
+.pozostaleBurgery {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.tytulSekcji {
+  display: none;
+}
+
+.maleKarty {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  gap: var(--odstepKart);
+}
+
+.malaKarta {
+  display: flex;
+  flex-direction: column;
+  width: calc((100% - var(--odstepKart)) / 2);
+  padding: 40px 16px 16px;
+  border-radius: 28px;
+  background-color: var(--tloMalejKarty);
+}
+
+.goraKarty {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.kropki {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 3px;
+  width: 40px;
+  height: 24px;
+}
+
+.kropki span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--nieaktywnaKropka);
+}
+
+.kropki .wybrana {
+  width: 8px;
+  height: 8px;
+  background-color: var(--aktywnaKropka);
+}
+
+.malaKarta > .kropki {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.kalorie {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--bialy);
+  font-family: var(--czcionkaElementy);
+  font-size: 0.75rem;
+  line-height: 1.2;
+}
+
+.kalorie span {
+  color: var(--kolorMalegoOpisu);
+  font-size: 0.625rem;
+}
+
+.duzaKarta .kalorie {
+  border: 1px solid var(--obramowanieKarty);
+}
+
+.malaKarta .kalorie {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 40px;
+  height: 40px;
+}
+
+.obrazekBurgera {
+  align-self: center;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.duzaKarta > .obrazekBurgera {
+  width: 100%;
+  max-width: 360px;
+  height: 280px;
+  margin: 16px auto 20px;
+}
+
+.duzaKarta h1 {
+  font-size: 2.75rem;
+}
+
+.wartosciOdzywcze {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--czcionkaElementy);
+  font-size: 0.75rem;
+}
+
+.wartosciOdzywcze li {
+  padding: 6px 9px;
+  border: 1px solid var(--obramowanieKarty);
+  border-radius: 10px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.opis {
+  color: var(--kolorOpisu);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+.malaKarta > .obrazekBurgera {
+  width: 100%;
+  height: 106px;
+  margin-bottom: 12px;
+}
+
+.szczegolyProduktu {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.naglowekProduktu h3 {
+  font-size: 1.375rem;
+  text-align: center;
+}
+
+.malaKarta .opis {
+  margin-top: 8px;
+  margin-bottom: 16px;
+  color: var(--kolorMalegoOpisu);
+  text-align: center;
+}

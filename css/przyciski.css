@@ -1,0 +1,131 @@
+.dolKarty {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.dolDuzejKarty {
+  gap: 12px;
+  padding-top: 24px;
+}
+
+.licznik {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 14px;
+  background-color: var(--tloDuzegoLicznika);
+  font-family: var(--czcionkaElementy);
+}
+
+.licznik button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 28px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background-color: transparent;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.licznik .odejmij {
+  color: var(--kolorMalegoOpisu);
+}
+
+.licznik .dodaj {
+  color: var(--tekstKoszyka);
+}
+
+.ilosc {
+  min-width: 1.5em;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.malaKarta .licznik {
+  background-color: var(--tloMalegoLicznika);
+}
+
+.malaKarta .licznik button {
+  width: 24px;
+}
+
+.cena {
+  margin-left: auto;
+  font-family: var(--czcionkaElementy);
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.duzaKarta .cena {
+  font-size: 1.875rem;
+}
+
+.koszyk {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 38px;
+  height: 40px;
+  padding: 9px;
+  border: 0;
+  border-radius: 14px;
+  background-color: var(--tloKoszyka);
+  color: var(--tekstKoszyka);
+  font-family: var(--czcionkaElementy);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.koszyk img {
+  flex-shrink: 0;
+  width: 19px;
+  height: 19px;
+  object-fit: contain;
+}
+
+.duzyKoszyk {
+  gap: 12px;
+  width: auto;
+  min-height: 44px;
+  height: auto;
+  padding: 12px 16px;
+}
+
+.duzyKoszyk span {
+  padding-left: 12px;
+  border-left: 1px solid rgb(183, 212, 192);
+  white-space: nowrap;
+}
+
+.przyciskiLogowania button,
+.koszyk,
+.przyciskIkony {
+  transition: filter 0.2s ease;
+}
+
+.przyciskiLogowania button:hover,
+.koszyk:hover,
+.przyciskIkony:hover {
+  filter: brightness(0.96);
+}
+
+.licznik button:hover {
+  background-color: rgb(0 0 0 / 6%);
+}
+
+.karta:hover > .obrazekBurgera {
+  transform: rotate(2deg);
+}

@@ -1,0 +1,121 @@
+.pasekBoczny {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: flex-start;
+  flex-shrink: 0;
+  width: var(--szerokoscPaska);
+  min-height: 100vh;
+  padding-top: 28px;
+  border-right: 1px solid var(--obramowanieKarty);
+}
+
+.przyciskIkony {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border: 0;
+  border-radius: 14px;
+  background-color: transparent;
+}
+
+.przyciskIkony img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.przyciskMenu {
+  margin-top: 190px;
+  background-color: var(--tloDuzegoLicznika);
+  padding: 0;
+}
+
+.przyciskMenu img {
+  width: 100%;
+  height: 100%;
+}
+
+.glownaZawartosc {
+  flex: 1;
+  min-width: 0;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 32px 40px;
+}
+
+.naglowekStrony {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  min-height: 108px;
+  padding: 24px 0;
+}
+
+.menuGlowne {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 32px;
+}
+
+.menuGlowne button {
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.menuGlowne button:hover,
+.menuGlowne .aktywnaZakladka {
+  color: var(--kolorAktywnejZakladki);
+}
+
+.wybranaZakladka {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  margin-top: -8px;
+}
+
+.kropkaMenu {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--kolorAktywnejZakladki);
+}
+
+.przyciskiLogowania {
+  display: flex;
+  flex-shrink: 0;
+  gap: 12px;
+}
+
+.przyciskiLogowania button {
+  min-height: 44px;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 14px;
+  font-family: var(--czcionkaElementy);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.zaloguj {
+  background-color: var(--tloLogowania);
+  color: var(--bialy);
+}
+
+.zarejestruj {
+  background-color: var(--tloRejestracji);
+  color: var(--tekstRejestracji);
+}
