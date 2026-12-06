@@ -80,9 +80,11 @@
 
   .przyciskiLogowania {
     order: -1;
+    flex-wrap: wrap;
     justify-content: flex-end;
     gap: 8px;
-    min-height: 40px;
+    min-height: 44px;
+    padding-left: 92px;
   }
 
   .przyciskiLogowania button {
