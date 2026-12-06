@@ -1,213 +1,289 @@
 <!doctype html>
-
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Classic Burger</title>
-    <link rel="icon" type="svg" href="assets/classic.svg" />
-    <link rel="stylesheet" href="css/normalize.css" />
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/style.css" />
 
-    <link rel="stylesheet" href="https://cloudflare.com" />
-    <script src="javaScript.js" defer></script>
+    <link rel="icon" type="image/svg+xml" href="./assets/classic.svg" />
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Gelasio:wght@400;600&amp;family=Inter:wght@400;600;700&amp;display=swap"
+    />
+
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <script src="./javaScript.js" defer></script>
   </head>
+
   <body>
-    <nav id="sidebar">
-      <a href=""><img id="lupa" src="./assets/lupa.png" alt="lupa" /></a>
-      <a href=""><img id="wiecej" src="./assets/wiecej.png" alt="wiecej" /></a>
-    </nav>
-    <div id="mainContent">
-      <header>
-        <a href="">Home</a>
-        <div id="wybranaZakladka">
-          <span></span>
-          <a href="" id="aktualnaZakladka">Products</a>
-        </div>
-        <a href="">Recipes</a>
-        <a href="">About</a>
-        <div id="sekcjaLoginowa">
-          <a href="" id="LogIn">Log in</a>
-          <a href="" id="SignIn">Sign up</a>
+    <aside class="pasekBoczny">
+      <button type="button" class="przyciskIkony">
+        <img src="./assets/lupa.png" alt="Search" />
+      </button>
+
+      <button type="button" class="przyciskIkony przyciskMenu">
+        <img src="./assets/wiecej.png" alt="Menu" />
+      </button>
+    </aside>
+
+    <div class="glownaZawartosc">
+      <header class="naglowekStrony">
+        <nav class="menuGlowne">
+          <button type="button">Home</button>
+
+          <div class="wybranaZakladka">
+            <span class="kropkaMenu"></span>
+            <button type="button" class="aktywnaZakladka">Products</button>
+          </div>
+
+          <button type="button">Recipes</button>
+          <button type="button">About</button>
+        </nav>
+
+        <div class="przyciskiLogowania">
+          <button type="button" class="zaloguj">Log in</button>
+          <button type="button" class="zarejestruj">Sign up</button>
         </div>
       </header>
-      <main>
-        <div id="classicBurger">
+
+      <main class="produkty">
+        <article class="karta duzaKarta">
           <div class="goraKarty">
             <div class="kropki">
-              <span class="wybrane"></span>
+              <span class="wybrana"></span>
               <span></span>
               <span></span>
               <span></span>
             </div>
-            <div id="kcal">
-              <h3>472</h3>
+
+            <p class="kalorie">
+              <strong>472</strong>
               <span>kcal</span>
-            </div>
+            </p>
           </div>
-          <img src="./assets/classic.svg" alt="classic" />
+
+          <img
+            class="obrazekBurgera"
+            src="./assets/classic.svg"
+            alt="Classic Burger"
+          />
+
           <h1>Classic Burger</h1>
-          <div id="wartosciBox">
-            <h3>Fat – <span class="wartosc">26 g</span></h3>
-            <h3>Saturates – <span class="wartosc">10 g</span></h3>
-            <h3>Sugars – <span class="wartosc">18 g</span></h3>
-            <h3>Salt – <span class="wartosc">1 g</span></h3>
-          </div>
-          <span id="opis"
-            >The classic burger is an all-time BBQ favourite. Juicy beef patties
+
+          <ul class="wartosciOdzywcze">
+            <li>Fat – <strong>26 g</strong></li>
+            <li>Saturates – <strong>10 g</strong></li>
+            <li>Sugars – <strong>18 g</strong></li>
+            <li>Salt – <strong>1 g</strong></li>
+          </ul>
+
+          <p class="opis">
+            The classic burger is an all-time BBQ favourite. Juicy beef patties
             with crispy bacon, cheddar, onion, tomato and fresh lettuce, all
-            tucked into a toasted sesame bun.</span
-          >
-          <div class="dolDuze">
-            <div class="iloscDuze">
-              <button class="odejmij">&minus;</button>
-              <span class="wartosc">0</span>
-              <button class="dodaj">&plus;</button>
-            </div>
-            <div class="strefaKoszykowaDuze">
-              <span id="cenaDuze">$16</span>
+            tucked into a toasted sesame bun.
+          </p>
 
-              <button class="koszykDuze">
-                <img src="./assets/koszyk.svg" alt="koszyk" />
-                <span id="kreskaDuza"></span>
-                <span>Add to Cart</span>
-              </button>
+          <div class="dolKarty dolDuzejKarty">
+            <div class="licznik">
+              <button type="button" class="odejmij">−</button>
+              <span class="ilosc">0</span>
+              <button type="button" class="dodaj">+</button>
             </div>
-          </div>
-        </div>
 
-        <div id="PrawaSekcja">
-          <div class="malyBurger">
-            <div class="goraKarty">
-              <div class="kropkiMale">
-                <span class="wybrane"></span>
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-              <div class="kcalMale">
-                <h3>326</h3>
-                <span>kcal</span>
-              </div>
-            </div>
-            <img src="./assets/double.svg" alt="double" />
-            <h1>Double Burger</h1>
-            <span class="opisMale"
-              >Two beef patties, double cheddar, tomato and crisp lettuce.</span
-            >
-            <div class="dolMale">
-              <div class="iloscMale">
-                <button class="odejmij">&minus;</button>
-                <span class="wartosc">0</span>
-                <button class="dodaj">&plus;</button>
-              </div>
-              <div class="strefaKoszykowaMale">
-                <span class="cenaMale">$18</span>
-                <button class="koszykMale">
-                  <img src="./assets/koszyk.svg" alt="koszyk" />
-                </button>
-              </div>
-            </div>
+            <span class="cena">$16</span>
+
+            <button type="button" class="koszyk duzyKoszyk">
+              <img src="./assets/koszyk.svg" alt="" />
+              <span>Add to Cart</span>
+            </button>
           </div>
-          <div class="malyBurger">
-            <div class="goraKarty">
-              <div class="kropkiMale">
-                <span class="wybrane"></span>
+        </article>
+
+        <section class="pozostaleBurgery">
+          <h2 class="tytulSekcji">More burgers</h2>
+
+          <div class="maleKarty">
+            <article class="karta malaKarta">
+              <div class="kropki">
+                <span class="wybrana"></span>
                 <span></span>
                 <span></span>
                 <span></span>
               </div>
-              <div class="kcalMale">
-                <h3>218</h3>
-                <span>kcal</span>
+
+              <img
+                class="obrazekBurgera"
+                src="./assets/double.svg"
+                alt="Double Burger"
+              />
+
+              <div class="szczegolyProduktu">
+                <div class="naglowekProduktu">
+                  <h3>Double Burger</h3>
+
+                  <p class="kalorie">
+                    <strong>326</strong>
+                    <span>kcal</span>
+                  </p>
+                </div>
+
+                <p class="opis">
+                  Two beef patties, double cheddar, tomato and crisp lettuce.
+                </p>
+
+                <div class="dolKarty">
+                  <div class="licznik">
+                    <button type="button" class="odejmij">−</button>
+                    <span class="ilosc">0</span>
+                    <button type="button" class="dodaj">+</button>
+                  </div>
+
+                  <span class="cena">$18</span>
+
+                  <button type="button" class="koszyk">
+                    <img src="./assets/koszyk.svg" alt="Add to cart" />
+                  </button>
+                </div>
               </div>
-            </div>
-            <img src="./assets/green.svg" alt="green" />
-            <h1>Green Burger</h1>
-            <span class="opisMale"
-              >Spinach bun, crispy chicken, fresh herbs and lemon mayo.</span
-            >
-            <div class="dolMale">
-              <div class="iloscMale">
-                <button class="odejmij">&minus;</button>
-                <span class="wartosc">0</span>
-                <button class="dodaj">&plus;</button>
+            </article>
+
+            <article class="karta malaKarta">
+              <div class="kropki">
+                <span class="wybrana"></span>
+                <span></span>
+                <span></span>
+                <span></span>
               </div>
-              <div class="strefaKoszykowaMale">
-                <span class="cenaMale">$20</span>
-                <button class="koszykMale">
-                  <img src="./assets/koszyk.svg" alt="koszyk" />
-                </button>
+
+              <img
+                class="obrazekBurgera"
+                src="./assets/green.svg"
+                alt="Green Burger"
+              />
+
+              <div class="szczegolyProduktu">
+                <div class="naglowekProduktu">
+                  <h3>Green Burger</h3>
+
+                  <p class="kalorie">
+                    <strong>218</strong>
+                    <span>kcal</span>
+                  </p>
+                </div>
+
+                <p class="opis">
+                  Spinach bun, crispy chicken, fresh herbs and lemon mayo.
+                </p>
+
+                <div class="dolKarty">
+                  <div class="licznik">
+                    <button type="button" class="odejmij">−</button>
+                    <span class="ilosc">0</span>
+                    <button type="button" class="dodaj">+</button>
+                  </div>
+
+                  <span class="cena">$20</span>
+
+                  <button type="button" class="koszyk">
+                    <img src="./assets/koszyk.svg" alt="Add to cart" />
+                  </button>
+                </div>
               </div>
-            </div>
+            </article>
+
+            <article class="karta malaKarta">
+              <div class="kropki">
+                <span class="wybrana"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+
+              <img
+                class="obrazekBurgera"
+                src="./assets/chili.svg"
+                alt="Taj Chili Burger"
+              />
+
+              <div class="szczegolyProduktu">
+                <div class="naglowekProduktu">
+                  <h3>Taj Chili Burger</h3>
+
+                  <p class="kalorie">
+                    <strong>280</strong>
+                    <span>kcal</span>
+                  </p>
+                </div>
+
+                <p class="opis">
+                  Beetroot bun, spicy beef, pickled onion and mango chili sauce.
+                </p>
+
+                <div class="dolKarty">
+                  <div class="licznik">
+                    <button type="button" class="odejmij">−</button>
+                    <span class="ilosc">0</span>
+                    <button type="button" class="dodaj">+</button>
+                  </div>
+
+                  <span class="cena">$22</span>
+
+                  <button type="button" class="koszyk">
+                    <img src="./assets/koszyk.svg" alt="Add to cart" />
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="karta malaKarta">
+              <div class="kropki">
+                <span class="wybrana"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+
+              <img
+                class="obrazekBurgera"
+                src="./assets/healthy.svg"
+                alt="Healthy Burger"
+              />
+
+              <div class="szczegolyProduktu">
+                <div class="naglowekProduktu">
+                  <h3>Healthy Burger</h3>
+
+                  <p class="kalorie">
+                    <strong>312</strong>
+                    <span>kcal</span>
+                  </p>
+                </div>
+
+                <p class="opis">
+                  Grilled chicken, avocado sauce, tomato and baby spinach.
+                </p>
+
+                <div class="dolKarty">
+                  <div class="licznik">
+                    <button type="button" class="odejmij">−</button>
+                    <span class="ilosc">0</span>
+                    <button type="button" class="dodaj">+</button>
+                  </div>
+
+                  <span class="cena">$14</span>
+
+                  <button type="button" class="koszyk">
+                    <img src="./assets/koszyk.svg" alt="Add to cart" />
+                  </button>
+                </div>
+              </div>
+            </article>
           </div>
-          <div class="malyBurger">
-            <div class="goraKarty">
-              <div class="kropkiMale">
-                <span class="wybrane"></span>
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-              <div class="kcalMale">
-                <h3>280</h3>
-                <span>kcal</span>
-              </div>
-            </div>
-            <img src="./assets/chili.svg" alt="chili" />
-            <h1>Taj Chili Burger</h1>
-            <span class="opisMale"
-              >Beetroot bun, spicy beef, pickled onion and mango chili
-              sauce.</span
-            >
-            <div class="dolMale">
-              <div class="iloscMale">
-                <button class="odejmij">&minus;</button>
-                <span class="wartosc">0</span>
-                <button class="dodaj">&plus;</button>
-              </div>
-              <div class="strefaKoszykowaMale">
-                <span class="cenaMale">$22</span>
-                <button class="koszykMale">
-                  <img src="./assets/koszyk.svg" alt="koszyk" />
-                </button>
-              </div>
-            </div>
-          </div>
-          <div class="malyBurger">
-            <div class="goraKarty">
-              <div class="kropkiMale">
-                <span class="wybrane"></span>
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-              <div class="kcalMale">
-                <h3>312</h3>
-                <span>kcal</span>
-              </div>
-            </div>
-            <img src="./assets/healthy.svg" alt="healthy" />
-            <h1>Healthy Burger</h1>
-            <span class="opisMale"
-              >Grilled chicken, avocado sauce, tomato and baby spinach.</span
-            >
-            <div class="dolMale">
-              <div class="iloscMale">
-                <button class="odejmij">&minus;</button>
-                <span class="wartosc">0</span>
-                <button class="dodaj">&plus;</button>
-              </div>
-              <div class="strefaKoszykowaMale">
-                <span class="cenaMale">$14</span>
-                <button class="koszykMale">
-                  <img src="./assets/koszyk.svg" alt="koszyk" />
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
+        </section>
       </main>
     </div>
   </body>

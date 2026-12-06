@@ -1,607 +1,727 @@
 :root {
-  --wysokosc: 680px;
-  --margines: 75px;
-  --mnoznik: 0.65;
+  --czcionkaTekst: "Gelasio", Georgia, serif;
+  --czcionkaElementy: "Inter", Arial, sans-serif;
+
+  --kolorTekstu: rgb(26, 26, 26);
+  --kolorOpisu: rgb(94, 94, 94);
+  --kolorMalegoOpisu: rgb(107, 107, 107);
+
+  --kolorAktywnejZakladki: rgb(21, 128, 61);
+
+  --tloLogowania: rgb(194, 65, 12);
+  --tloRejestracji: rgb(253, 236, 231);
+  --tekstRejestracji: rgb(180, 56, 26);
+
+  --tloKoszyka: rgb(227, 241, 231);
+  --tekstKoszyka: rgb(22, 101, 52);
+
+  --aktywnaKropka: rgb(232, 96, 60);
+  --nieaktywnaKropka: rgb(212, 212, 212);
+
+  --tloMalejKarty: rgb(246, 246, 246);
+  --obramowanieKarty: rgb(232, 232, 232);
+
+  --tloDuzegoLicznika: rgb(242, 242, 242);
+  --tloMalegoLicznika: rgb(233, 233, 233);
+
+  --bialy: rgb(255, 255, 255);
+
+  --szerokoscPaska: 96px;
+  --odstepKart: 20px;
 }
 
-html {
-  font-size: 15px;
-}
-
-html::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-}
-
-html::-webkit-scrollbar-track {
-  background: #fff;
-}
-
-html::-webkit-scrollbar-thumb {
-  background: #bbb;
-  border-radius: 7px;
-}
-
-html::-webkit-scrollbar-thumb:hover {
-  background: #ccc;
-}
-
-body {
-  display: flex;
-  padding: 0px;
-  margin: 0px;
-  min-height: 100vh;
-}
-
-#sidebar {
-  position: sticky;
-  top: 0;
-  align-self: flex-start;
-
-  display: flex;
-  flex-direction: column;
-
-  border-right: solid 1px #eee;
-
-  width: 90px;
-  min-height: 100vh;
-
-  flex-shrink: 0;
-
-  gap: 200px;
-  padding-top: 12.5px;
-
+* {
   box-sizing: border-box;
 }
 
-#lupa {
-  display: block;
-  width: 20px;
-  height: 20px;
-  margin: 35px;
+html {
+  font-size: 100%;
 }
 
-#wiecej {
-  display: block;
-
-  position: sticky;
-  top: 20px;
-
-  width: 65px;
-  height: auto;
-  margin: 12.5px;
-}
-
-header {
+body {
+  position: relative;
   display: flex;
-  align-items: center;
-  width: 1304px;
-  height: 50px;
-  color: black;
-  margin: 35px;
-  margin-left: 65px;
-  gap: 45px;
+  min-height: 100vh;
+  margin: 0;
+  background-color: var(--bialy);
+  color: var(--kolorTekstu);
+  font-family: var(--czcionkaTekst);
 }
 
-header a {
-  text-decoration: none;
-  font-size: 20px;
+button {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
   font-weight: 600;
-  white-space: nowrap;
-
-  color: black;
+  line-height: 1.2;
 }
 
-#aktualnaZakladka {
-  text-decoration: none;
-  font-size: 20px;
-  font-weight: 600;
-  white-space: nowrap;
-
-  color: green;
-}
-
-#wybranaZakladka {
+.pasekBoczny {
+  position: sticky;
+  top: 0;
   display: flex;
   flex-direction: column;
-
-  margin-bottom: 7px;
+  align-items: center;
+  align-self: flex-start;
+  flex-shrink: 0;
+  width: var(--szerokoscPaska);
+  min-height: 100vh;
+  padding-top: 28px;
+  border-right: 1px solid var(--obramowanieKarty);
 }
 
-#wybranaZakladka span {
-  background-color: green;
-  width: 7px;
-  height: 7px;
-  border-radius: 100%;
-  align-self: center;
-}
-
-#sekcjaLoginowa {
+.przyciskIkony {
   display: flex;
-  gap: 15px;
-  justify-self: flex-end;
-
-  margin-left: auto;
-}
-
-#sekcjaLoginowa a {
-  display: flex;
-
-  padding: 10px;
-  width: 120px;
-  height: 50px;
-
   justify-content: center;
   align-items: center;
-
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-
-  border-radius: 2vh;
-  font-weight: normal;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border: 0;
+  border-radius: 14px;
+  background-color: transparent;
 }
 
-#LogIn {
-  background-color: #bd3d0a;
-  color: #ffffff;
+.przyciskIkony img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
 }
 
-#SignIn {
-  background-color: #fcece8;
-  color: #bd3d0a;
+.przyciskMenu {
+  margin-top: 190px;
+  background-color: var(--tloDuzegoLicznika);
+  padding: 0;
 }
 
-#mainContent {
+.przyciskMenu img {
+  width: 100%;
+  height: 100%;
+}
+
+.glownaZawartosc {
+  flex: 1;
+  min-width: 0;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 32px 40px;
+}
+
+.naglowekStrony {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  min-height: 108px;
+  padding: 24px 0;
+}
+
+.menuGlowne {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 32px;
+}
+
+.menuGlowne button {
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.menuGlowne button:hover,
+.menuGlowne .aktywnaZakladka {
+  color: var(--kolorAktywnejZakladki);
+}
+
+.wybranaZakladka {
   display: flex;
   flex-direction: column;
-  min-width: calc(100vw - 90px);
-  width: max-content;
-  margin-bottom: 50px;
+  align-items: center;
+  gap: 3px;
+  margin-top: -8px;
 }
 
-#mainContent main > div {
+.kropkaMenu {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--kolorAktywnejZakladki);
+}
+
+.przyciskiLogowania {
+  display: flex;
+  flex-shrink: 0;
+  gap: 12px;
+}
+
+.przyciskiLogowania button {
+  min-height: 44px;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 14px;
+  font-family: var(--czcionkaElementy);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.zaloguj {
+  background-color: var(--tloLogowania);
+  color: var(--bialy);
+}
+
+.zarejestruj {
+  background-color: var(--tloRejestracji);
+  color: var(--tekstRejestracji);
+}
+
+.produkty {
+  display: flex;
+  align-items: stretch;
+  gap: var(--odstepKart);
+}
+
+.karta {
+  position: relative;
+  min-width: 0;
+}
+
+.duzaKarta {
   display: flex;
   flex-direction: column;
+  width: 45%;
+  padding: 28px;
+  border: 1px solid var(--obramowanieKarty);
+  border-radius: 32px;
+}
+
+.pozostaleBurgery {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.tytulSekcji {
+  display: none;
+}
+
+.maleKarty {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  gap: var(--odstepKart);
+}
+
+.malaKarta {
+  display: flex;
+  flex-direction: column;
+  width: calc((100% - var(--odstepKart)) / 2);
+  padding: 40px 16px 16px;
+  border-radius: 28px;
+  background-color: var(--tloMalejKarty);
 }
 
 .goraKarty {
   display: flex;
   justify-content: space-between;
-
   align-items: flex-start;
 }
 
 .kropki {
   display: flex;
-
-  gap: 0.55cqh;
   align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+  gap: 3px;
+  width: 40px;
+  height: 24px;
 }
 
 .kropki span {
-  background-color: #ccc;
-  width: 1.2cqh;
-  height: 1.2cqh;
-  border-radius: 100%;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--nieaktywnaKropka);
 }
 
-.wybrane {
-  box-sizing: content-box;
-  background-color: orange !important;
-  border: solid orange 2px;
-}
-
-#kcal {
-  display: flex;
-  flex-direction: column;
-
-  justify-self: flex-end;
-
-  font-family: Arial, Helvetica, sans-serif;
-
-  padding: 0.55cqh;
-  border: #eee solid 2px;
-  border-radius: 100%;
-
-  align-self: flex-end;
-  justify-content: center;
-  align-items: center;
-
-  width: 10.5cqh;
-  height: 10.5cqh;
-
-  font-size: 2cqh;
-}
-
-#kcal h3 {
-  font-weight: bold;
-  margin: 0px;
-  padding: 0px;
-}
-
-#kcal span {
-  color: #888;
-}
-
-#classicBurger {
-  display: flex;
-  flex-direction: column;
-
-  flex-shrink: 0;
-  height: 800px;
-  aspect-ratio: 0.75 / 1;
-  margin-left: 65px;
-  border: solid #eee 2px;
-  border-radius: 50px;
-
-  padding: 4.5cqh;
-
-  box-sizing: border-box;
-  container-type: size;
-}
-
-#classicBurger > img {
-  display: flex;
-  align-self: center;
-  width: 55cqh;
-  margin-top: 3cqh;
-}
-
-#classicBurger > h1 {
-  font-size: 8cqh;
-  margin: 0;
-}
-
-#wartosciBox {
-  display: flex;
-  flex-direction: row;
-  width: auto;
-  gap: 1.65cqh;
-
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 1.6cqh;
-  margin: 2.65cqh;
-  margin-left: 0px;
-}
-
-#wartosciBox h3 {
-  margin: 0px;
-  font-weight: lighter;
-
-  padding: 0.95cqh 2.25cqh;
-  border: solid #eee 2px;
-  border-radius: 10px;
-}
-
-.wartosc {
-  font-weight: bold;
-}
-
-#opis {
-  color: #555;
-  font-size: 2.4cqh;
-}
-
-.iloscDuze {
-  display: flex;
-  align-items: center;
-
-  font-family: sans-serif, Arial, Helvetica;
-
-  background-color: #f4f4f4;
-
-  width: 17.3cqh;
-  padding: 0.65cqh;
-  border-radius: 10px;
-
-  margin-top: 4cqh;
-}
-
-.iloscDuze button {
-  display: flex;
-
-  justify-content: center;
-  align-items: center;
-
-  width: 5.3cqh;
-  height: 5.3cqh;
-  line-height: 1;
-  font-size: 3cqh;
-  margin: 0px;
-  background: none;
-  border: none;
-
-  cursor: pointer;
-}
-
-.iloscDuze span {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 5.3cqh;
-  height: 5.3cqh;
-
-  font-size: 2.4cqh;
-}
-
-.odejmij {
-  color: #555;
-}
-
-.dodaj {
-  color: green;
-}
-
-.dolDuze {
-  display: flex;
-}
-
-.koszykDuze {
-  display: flex;
-
-  justify-content: center;
-  align-items: center;
-
-  font-size: 2.4cqh;
-  font-weight: bold;
-  font-family: sans-serif, Arial, Helvetica;
-  border: none;
-  background-color: #e5f1e8;
-  color: #235d3a;
-  width: 27.9cqh;
-  height: 7.95cqh;
-  padding: 0.65cqh;
-  border-radius: 10px;
-
-  cursor: pointer;
-}
-
-.koszykDuze img {
-  width: 2.6cqh;
-  margin: 1.3cqh;
-}
-
-.koszykDuze span {
-  padding: 1.3cqh;
-}
-
-#kreskaDuza {
-  border-left: solid #9ec9a9 2px;
-  height: 3.3cqh;
-  padding: 0px;
-}
-
-.strefaKoszykowaDuze {
-  display: flex;
-  align-items: center;
-  margin-top: 4cqh;
-
-  margin-left: auto;
-}
-
-#cenaDuze {
-  display: flex;
-
-  text-align: center;
-  font-size: 5.6cqh;
-  font-family: sans-serif, Arial, Helvetica;
-  font-weight: bold;
-  margin-right: 2.6cqh;
-}
-
-.malyBurger {
-  display: flex;
-  flex-direction: column;
-  background-color: #f7f7f7;
-
-  flex-shrink: 0;
-  height: 390px;
-  min-height: 390px;
-  width: 332px;
-  min-width: 332px;
-  border: solid #eee 2px;
-  border-radius: 50px;
-
-  padding: 22px;
-
-  box-sizing: border-box;
-  container-type: size;
-
-  transition:
-    box-shadow 0.25s ease,
-    transform 0.25s ease;
-}
-
-.malyBurger > img {
-  height: 40cqh;
-  margin: 5px;
-  margin-left: auto;
-  margin-right: auto;
-  object-fit: contain;
-  flex-shrink: 0;
-}
-
-.malyBurger > h1 {
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.koszykMale img {
-  width: 5cqh;
-  height: 5cqh;
-}
-
-.koszykMale {
-  display: flex;
-
-  justify-content: center;
-  align-items: center;
-
-  font-size: 2.4cqh;
-  font-weight: bold;
-  font-family: sans-serif, Arial, Helvetica;
-  border: none;
-  background-color: #e5f1e8;
-  color: #235d3a;
-  padding: 0.65cqh;
-  border-radius: 10px;
-
-  cursor: pointer;
-  width: 11cqh;
-  height: 11cqh;
-  margin: 0;
-}
-
-.kropkiMale {
-  display: flex;
-
-  gap: 4px;
-  align-items: center;
-}
-
-.kropkiMale span {
-  background-color: #ccc;
+.kropki .wybrana {
   width: 8px;
   height: 8px;
-  border-radius: 100%;
+  background-color: var(--aktywnaKropka);
 }
 
-.kcalMale {
+.malaKarta > .kropki {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.kalorie {
   display: flex;
   flex-direction: column;
-  background-color: #fff;
-
-  justify-self: flex-end;
-
-  font-family: Arial, Helvetica, sans-serif;
-
-  padding: 0.55cqh;
-  border: #eee solid 2px;
-  border-radius: 100%;
-
-  align-self: flex-end;
   justify-content: center;
   align-items: center;
-
-  width: 15.5cqh;
-  height: 15.5cqh;
-
-  font-size: 2cqh;
-}
-
-.kcalMale h3 {
-  font-size: 12px;
-  font-weight: bold;
-  margin: 0px;
-  padding: 0px;
-}
-
-.kcalMale span {
-  font-size: 10px;
-  color: #888;
-}
-
-main {
-  display: flex;
-}
-
-#PrawaSekcja {
-  display: flex;
-  flex-direction: row !important;
-  flex-wrap: wrap;
-  width: 704px;
   flex-shrink: 0;
-  height: auto;
-  gap: 20px;
-  margin-left: 20px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--bialy);
+  font-family: var(--czcionkaElementy);
+  font-size: 0.75rem;
+  line-height: 1.2;
 }
 
-.opisMale {
-  color: #555;
-  font-size: 4.2cqh;
-  text-align: center;
-  margin: 10px;
+.kalorie span {
+  color: var(--kolorMalegoOpisu);
+  font-size: 0.625rem;
 }
 
-.dolMale {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
+.duzaKarta .kalorie {
+  border: 1px solid var(--obramowanieKarty);
+}
+
+.malaKarta .kalorie {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 40px;
+  height: 40px;
+}
+
+.obrazekBurgera {
+  align-self: center;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.duzaKarta > .obrazekBurgera {
   width: 100%;
-  margin-top: auto;
-  padding: 0 2cqh 1.5cqh 2cqh;
-  box-sizing: border-box;
+  max-width: 360px;
+  height: 280px;
+  margin: 16px auto 20px;
 }
 
-.iloscMale {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 1.5cqh;
-  font-family: sans-serif, Arial, Helvetica;
-  background-color: #ededed;
-  width: 24cqh;
-  height: 11cqh;
-  border-radius: 12px;
-  box-sizing: border-box;
+.duzaKarta h1 {
+  font-size: 2.75rem;
 }
 
-.iloscMale button {
+.wartosciOdzywcze {
   display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 5.5cqh;
-  height: 5.5cqh;
-  line-height: 1;
-  font-size: 4.5cqh;
-  margin: 0;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0;
   padding: 0;
-  background: none;
-  border: none;
-  cursor: pointer;
+  list-style: none;
+  font-family: var(--czcionkaElementy);
+  font-size: 0.75rem;
 }
 
-.iloscMale span {
+.wartosciOdzywcze li {
+  padding: 6px 9px;
+  border: 1px solid var(--obramowanieKarty);
+  border-radius: 10px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.opis {
+  color: var(--kolorOpisu);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+.malaKarta > .obrazekBurgera {
+  width: 100%;
+  height: 106px;
+  margin-bottom: 12px;
+}
+
+.szczegolyProduktu {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.naglowekProduktu h3 {
+  font-size: 1.375rem;
+  text-align: center;
+}
+
+.malaKarta .opis {
+  margin-top: 8px;
+  margin-bottom: 16px;
+  color: var(--kolorMalegoOpisu);
+  text-align: center;
+}
+
+.dolKarty {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.dolDuzejKarty {
+  gap: 12px;
+  padding-top: 24px;
+}
+
+.licznik {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 14px;
+  background-color: var(--tloDuzegoLicznika);
+  font-family: var(--czcionkaElementy);
+}
+
+.licznik button {
   display: flex;
   justify-content: center;
   align-items: center;
-  min-width: 4cqh;
-  font-size: 4.2cqh;
-  font-weight: bold;
-  color: #222;
+  width: 28px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background-color: transparent;
+  font-size: 1rem;
+  line-height: 1;
 }
 
-.strefaKoszykowaMale {
-  display: flex;
-  flex-direction: row;
+.licznik .odejmij {
+  color: var(--kolorMalegoOpisu);
 }
 
-.cenaMale {
-  display: flex;
-  align-items: center;
+.licznik .dodaj {
+  color: var(--tekstKoszyka);
+}
+
+.ilosc {
+  min-width: 1.5em;
+  font-size: 0.875rem;
+  font-weight: 600;
   text-align: center;
-  font-size: 5.6cqh;
-  font-family: sans-serif, Arial, Helvetica;
-  font-weight: bold;
-  margin-right: 2.6cqh;
 }
 
-.malyBurger:hover,
-#classicBurger:hover {
-  scale: 1.01;
+.malaKarta .licznik {
+  background-color: var(--tloMalegoLicznika);
 }
 
-.malyBurger:hover,
-#classicBurger:hover {
-  transition: scale 0.5s ease;
+.malaKarta .licznik button {
+  width: 24px;
 }
 
-#classicBurger > img,
-.malyBurger > img {
-  transition: transform 0.5s ease;
+.cena {
+  margin-left: auto;
+  font-family: var(--czcionkaElementy);
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
 }
 
-#classicBurger:hover > img,
-.malyBurger:hover > img {
+.duzaKarta .cena {
+  font-size: 1.875rem;
+}
+
+.koszyk {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 38px;
+  height: 40px;
+  padding: 9px;
+  border: 0;
+  border-radius: 14px;
+  background-color: var(--tloKoszyka);
+  color: var(--tekstKoszyka);
+  font-family: var(--czcionkaElementy);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.koszyk img {
+  flex-shrink: 0;
+  width: 19px;
+  height: 19px;
+  object-fit: contain;
+}
+
+.duzyKoszyk {
+  gap: 12px;
+  width: auto;
+  min-height: 44px;
+  height: auto;
+  padding: 12px 16px;
+}
+
+.duzyKoszyk span {
+  padding-left: 12px;
+  border-left: 1px solid rgb(183, 212, 192);
+  white-space: nowrap;
+}
+
+.przyciskiLogowania button,
+.koszyk,
+.przyciskIkony {
+  transition: filter 0.2s ease;
+}
+
+.przyciskiLogowania button:hover,
+.koszyk:hover,
+.przyciskIkony:hover {
+  filter: brightness(0.96);
+}
+
+.licznik button:hover {
+  background-color: rgb(0 0 0 / 6%);
+}
+
+.karta:hover > .obrazekBurgera {
   transform: rotate(2deg);
+}
+
+@media (min-width: 901px) and (max-width: 1100px) {
+  .glownaZawartosc {
+    padding: 0 24px 40px;
+  }
+
+  .menuGlowne {
+    gap: 22px;
+  }
+
+  .duzaKarta {
+    padding: 22px;
+  }
+
+  .duzaKarta > .obrazekBurgera {
+    height: 230px;
+  }
+
+  .duzyKoszyk {
+    gap: 8px;
+    padding: 12px 10px;
+  }
+
+  .duzyKoszyk span {
+    padding-left: 8px;
+  }
+}
+
+@media (max-width: 900px) {
+  body {
+    display: block;
+  }
+
+  .glownaZawartosc {
+    padding: 0 16px 24px;
+  }
+
+  .pasekBoczny {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    z-index: 1;
+    flex-direction: row-reverse;
+    gap: 8px;
+    width: auto;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .przyciskIkony {
+    width: 32px;
+    height: 40px;
+    padding: 7px;
+  }
+
+  .przyciskIkony img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .przyciskMenu {
+    margin-top: 0;
+  }
+
+  .naglowekStrony {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+    min-height: 0;
+    padding: 16px 0 24px;
+  }
+
+  .przyciskiLogowania {
+    order: -1;
+    justify-content: flex-end;
+    gap: 8px;
+    min-height: 40px;
+  }
+
+  .przyciskiLogowania button {
+    min-height: 40px;
+    padding: 10px;
+    font-size: 0.75rem;
+  }
+
+  .menuGlowne {
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .produkty {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .duzaKarta {
+    width: 100%;
+    padding: 20px;
+    border-radius: 28px;
+  }
+
+  .duzaKarta > .obrazekBurgera {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    margin: 16px auto 24px;
+  }
+
+  .duzaKarta h1 {
+    font-size: 2.125rem;
+  }
+
+  .wartosciOdzywcze {
+    margin: 16px 0;
+  }
+
+  .dolDuzejKarty {
+    gap: 12px;
+    padding-top: 20px;
+  }
+
+  .duzyKoszyk {
+    width: 100%;
+  }
+
+  .duzyKoszyk span {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .tytulSekcji {
+    display: block;
+    margin-bottom: 16px;
+    font-size: 1.5rem;
+  }
+
+  .maleKarty {
+    flex-direction: column;
+    flex-wrap: nowrap;
+  }
+
+  .malaKarta {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 14px 12px;
+    border-radius: 24px;
+  }
+
+  .malaKarta > .kropki {
+    display: none;
+  }
+
+  .malaKarta > .obrazekBurgera {
+    flex-shrink: 0;
+    width: 80px;
+    height: 104px;
+    margin: 0;
+  }
+
+  .naglowekProduktu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 4px 8px;
+  }
+
+  .naglowekProduktu h3 {
+    font-size: 1.125rem;
+    text-align: left;
+  }
+
+  .malaKarta .kalorie {
+    position: static;
+    flex-direction: row;
+    gap: 3px;
+    width: auto;
+    height: auto;
+    border-radius: 0;
+    background-color: transparent;
+    color: var(--kolorMalegoOpisu);
+    font-size: 0.625rem;
+    white-space: nowrap;
+  }
+
+  .malaKarta .kalorie strong {
+    font-weight: 400;
+  }
+
+  .malaKarta .opis {
+    margin-top: 5px;
+    margin-bottom: 12px;
+    text-align: left;
+  }
+
+  .malaKarta .cena {
+    font-size: 1.25rem;
+  }
+
+  .malaKarta .koszyk {
+    width: 34px;
+    height: 36px;
+    padding: 8px;
+  }
+  .przyciskMenu {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+  }
+
+  .przyciskMenu img {
+    width: 100%;
+    height: 100%;
+  }
 }

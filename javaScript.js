@@ -1,23 +1,23 @@
-const wszystko = document.querySelectorAll(".iloscDuze, .iloscMale");
+const liczniki = document.querySelectorAll(".licznik");
 
-wszystko.forEach((kontener) => {
-  const wyswietlacz = kontener.querySelector("span");
-  const dodaj = kontener.querySelector(".dodaj");
-  const odejmij = kontener.querySelector(".odejmij");
+liczniki.forEach((licznik) => {
+  const wyswietlacz = licznik.querySelector(".ilosc");
+  const dodaj = licznik.querySelector(".dodaj");
+  const odejmij = licznik.querySelector(".odejmij");
 
-  let stan = 0;
+  let ilosc = 0;
 
   dodaj.addEventListener("click", () => {
-    if (stan < 999) {
-      stan++;
-      wyswietlacz.textContent = stan;
+    if (ilosc < 999) {
+      ilosc++;
+      wyswietlacz.textContent = ilosc;
     }
   });
 
   odejmij.addEventListener("click", () => {
-    if (stan > 0) {
-      stan--;
-      wyswietlacz.textContent = stan;
+    if (ilosc > 0) {
+      ilosc--;
+      wyswietlacz.textContent = ilosc;
     }
   });
 });
